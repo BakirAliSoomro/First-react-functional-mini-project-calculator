@@ -1,0 +1,28 @@
+
+
+.calculator{
+    border: 2px solid;
+    width: 20%;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: black;
+
+}
+    .calculator2{
+        display: flex;
+        justify-content: center;
+        margin-top: 10%;
+    }
+
+    @media (max-width: 480px){
+        .calculator{
+            width: 95%;
+        }
+        .btn{
+            width: 22%;
+            aspect-ratio: 1/1;
+            height: auto;
+            margin: 1%;
+            font-size: 16px;
+        }
+    }
